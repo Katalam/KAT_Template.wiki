@@ -51,7 +51,7 @@ _player setVariable ["ACE_isEOD", false, true];
 * Now you can start to give items to the player but be careful `player` is not allowed, you need to use `_player`
 
 **Step 3**
-* After you gave all items to your player you (actually your not in the need) need to add a true at the last line in order to see later if your laodout worked
+* After you gave all items to your player you (actually your not in the need) need to add a true at the last line in order to see later if your loadout worked
 
 **Step 4**
 * Open the `CfgFunctions.hpp` and find the lines
