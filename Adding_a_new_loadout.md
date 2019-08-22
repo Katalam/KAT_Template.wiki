@@ -1,5 +1,3 @@
-# Adding a new loadout
-
 **Step 1**
 * Create a new file inside the `functions\loadouts` folder
 * It has to be name like `fn_X_Y.sqf`
@@ -62,7 +60,7 @@ class LOADOUT_PLAYER {
         file = "functions\loadouts";
         class NATO_AAT;
 ```
-* You need to add your line here directly after the other laodouts like here NATO_AAT (to be better then casual you give attention to the alphabetic order)
+* You need to add your line here directly after the other loadouts like here NATO_AAT (to be better then casual you give attention to the alphabetic order)
 * Your `CfgFunctions.hpp` should be like this now
 ```
 class LOADOUT_PLAYER {
